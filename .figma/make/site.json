@@ -1,0 +1,10 @@
+{
+  "description": "Play Tant Fant and Morris on mobile with campaign levels, AI or friend matches, clear rules, and tactile chalk-and-pebble gameplay.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
