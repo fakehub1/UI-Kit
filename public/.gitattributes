@@ -1,0 +1,5 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Store the bundled board art directly so a checkout needs no LFS hydration.
+courtyard.png -filter -diff -merge -text
